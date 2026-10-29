@@ -1,0 +1,11 @@
+services:
+  homebridge:
+    image: homebridge/homebridge:latest
+    container_name: homebridge2
+    network_mode: host
+    restart: always
+    volumes:
+    - _var_lib_docker_volumes_homebridge2__data:/homebridge
+volumes:
+  _var_lib_docker_volumes_homebridge2__data:
+    name: /var/lib/docker/volumes/homebridge2/_data
