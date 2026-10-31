@@ -5,7 +5,7 @@ services:
     network_mode: host
     restart: always
     volumes:
-    - _var_lib_docker_volumes_homebridge2__data:/homebridge
+    - homebridge2:/homebridge
 volumes:
-  _var_lib_docker_volumes_homebridge2__data:
-    name: /var/lib/docker/volumes/homebridge2/_data
+  homebridge2:
+    name: homebridge2
