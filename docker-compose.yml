@@ -1,6 +1,6 @@
 services:
   homebridge:
-    image: homebridge/homebridge:2026-12-31
+    image: homebridge/homebridge:2027-01-02
     container_name: homebridge2
     network_mode: host
     restart: always
